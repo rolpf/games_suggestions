@@ -1,24 +1,14 @@
-import { useState } from "react";
-
 import "./App.css";
+import Mood from "./components/Mood.jsx";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
-      <h1>Vite + React</h1>
+      <h1>What's your mood today ?</h1>
+      <h2>So I can suggest a video game for you</h2>
       <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
+        <Mood mood="happy" /> <Mood mood="sad" /> <Mood mood="angry" />
       </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
     </>
   );
 }
