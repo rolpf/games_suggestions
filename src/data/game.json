@@ -1,0 +1,22 @@
+[
+  {
+    "igdb_id": 17000,
+    "artworks": ["stardewvalley.jpeg"],
+    "cover": ["stardewvalley.jpeg"],
+    "genres": ["cozy"],
+    "name": "Stardew Valley",
+    "slug": "stardew-valley",
+    "tags": ["indie", "farming"]
+  },
+  [
+    {
+      "id": 264410,
+      "artworks": ["mouthwashing.jpeg"],
+      "cover": ["mouthwashing.jpeg"],
+      "genres": ["horror"],
+      "name": "Mouthwashing",
+      "slug": "mouthwashing",
+      "tags": ["psychological-horror", "short"]
+    }
+  ]
+]

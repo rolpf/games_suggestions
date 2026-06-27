@@ -1,22 +1,52 @@
 [
   {
     "name": "happy",
-    "emoji": ""
+    "emoji": "",
+    "tags": []
+  },
+  {
+    "name": "cheerful",
+    "emoji": "",
+    "tags": []
+  },
+  {
+    "name": "flirty",
+    "emoji": "",
+    "tags": []
   },
   {
     "name": "sad",
-    "emoji": ""
+    "emoji": "",
+    "tags": []
   },
   {
     "name": "anxious",
-    "emoji": ""
+    "emoji": "",
+    "tags": []
   },
   {
     "name": "optimistic",
-    "emoji": ""
+    "emoji": "",
+    "tags": []
+  },
+  {
+    "name": "nostalgic",
+    "emoji": "",
+    "tags": []
   },
   {
     "name": "calm",
-    "emoji": ""
+    "emoji": "",
+    "tags": []
+  },
+  {
+    "name": "silly",
+    "emoji": "",
+    "tags": []
+  },
+  {
+    "name": "curious",
+    "emoji": "",
+    "tags": []
   }
 ]
